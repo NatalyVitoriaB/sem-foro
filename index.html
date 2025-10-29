@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semáforo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Semáforo</h1>
+
+  <div id="semaforo">
+    <div id="vermelho" class="luz"></div>
+    <div id="amarelo" class="luz"></div>
+    <div id="verde" class="luz"></div>
+  </div>
+
+  <p id="status">Sequência pausada</p>
+
+  <div id="botoes">
+    <button id="btnIniciar">Iniciar</button>
+    <button id="btnParar">Parar</button>
+    <button id="btnVermelho">Vermelho</button>
+    <button id="btnAmarelo">Amarelo</button>
+    <button id="btnVerde">Verde</button>
+  </div>
+
+  <div id="controleVelocidade">
+    <label for="velocidade">Velocidade: </label>
+    <input type="range" id="velocidade" min="500" max="3000" step="100" value="1000">
+    <span id="valorVelocidade">1000</span> ms
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #683685;
+  color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+#semaforo {
+  width: 160px;
+  height: 410px;
+  margin: 0 auto 20px;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/e/e3/Traffic_light_red.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 0 0 25px rgba(172, 162, 162, 0.6);
+  position: relative;
+}
+
+.luz {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background-color: #111;
+  opacity: 0.25;
+  transition: opacity 0.4s, background-color 0.4s;
+  box-shadow: 0 0 0 transparent;
+}
+
+.luz.aceso {
+  opacity: 1;
+}
+
+#vermelho.aceso {
+  background-color: red;
+  box-shadow: 0 0 40px red;
+}
+
+#amarelo.aceso {
+  background-color: yellow;
+  box-shadow: 0 0 40px yellow;
+}
+
+#verde.aceso {
+  background-color: limegreen;
+  box-shadow: 0 0 40px limegreen;
+}
+
+#botoes {
+  margin: 15px 0;
+}
+
+button {
+  background-color: #363434;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #534f4f;
+  transform: scale(1.05);
+}
+
+
+#controleVelocidade {
+  margin-top: 15px;
+}
+
+input[type="range"] {
+  width: 200px;
+  accent-color: limegreen;
+}
+            
+#status {
+  margin-top: 20px;
+  font-weight: bold;
+}
